@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Large / binary files
+# PDFs of papers can be large and may be copyright-restricted; keep them local.
+# If you want to share a PDF with the group, remove or adjust the next line.
+*.pdf
+*.zip
+*.onnx
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Claude run scratch files
+.claude_run/
+~$*
